@@ -15,13 +15,23 @@ description: "Working papers, projects, publications, and open-source data and m
 <div class="section-index">01 <span>/</span> WORKING PAPERS</div>
 
 ::: {.research-item}
+<div class="item-index">2026 · POLITICAL METHODOLOGY / CAUSAL INFERENCE</div>
+
+### Regularizing Quantile Difference-in-Differences: Shrinkage, Rank Smoothing, and Bayesian Reweighting
+
+Develops regularized estimation strategies for quantile difference-in-differences, focusing on shrinkage, rank smoothing, and Bayesian reweighting.
+
+<div class="research-meta">Working paper · <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7786719" target="_blank" rel="noopener">SSRN preprint ↗</a></div>
+:::
+
+::: {.research-item}
 <div class="item-index">2026 · HPE / STATE CAPACITY</div>
 
 ### Exams, Elites, and the Local State: Bureaucratic Incorporation and Territorial Governance in Joseon Korea
 
 How does a centralized premodern state distribute resources across localities? This project examines whether access to the central civil bureaucracy was associated with where state relief was provided in Joseon Korea, using historical records of events and civil-service examinations.
 
-<div class="research-meta">Working paper · SSRN preprint</div>
+<div class="research-meta">Working paper · SSRN preprint · <a href="https://www.google.com/search?q=site%3Apapers.ssrn.com+%22Exams%2C+Elites%2C+and+the+Local+State%3A+Bureaucratic+Incorporation+and+Territorial+Governance+in+Joseon+Korea%22" target="_blank" rel="noopener">Find on SSRN ↗</a></div>
 :::
 
 ::: {.research-item}
@@ -41,7 +51,7 @@ Investigates how the 1980 Gwangju Democratization Movement shaped electoral poli
 
 Evaluates the transfer of political natural language inference models from English to Korean political text, focusing on cross-lingual transfer, local adaptation, and the challenges of domain-specific measurement.
 
-<div class="research-meta">Working paper · SSRN preprint</div>
+<div class="research-meta">Working paper · SSRN preprint · <a href="https://www.google.com/search?q=site%3Apapers.ssrn.com+%22Across+Languages+and+Political+Contexts%3A+Transfer+Learning+for+Political+Text+Classification%22" target="_blank" rel="noopener">Find on SSRN ↗</a></div>
 :::
 :::
 

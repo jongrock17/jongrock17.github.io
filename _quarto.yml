@@ -2,13 +2,15 @@ project:
   type: website
   output-dir: _site
   resources:
-    - cv.pdf
-    - images/favicon.svg
-
+  - cv.pdf
+  - images/favicon.svg
+  - site.css
 website:
-  title: "Jong Rock Jeong"
-  site-url: "https://jongrock17.github.io"
-  description: "Jong Rock Jeong is an M.A. student in Political Science and International Relations at Korea University. Research in comparative and historical political economy, state capacity, and political methodology."
+  title: Jong Rock Jeong
+  site-url: https://jongrock17.github.io
+  description: Jong Rock Jeong is an M.A. student in Political Science and International
+    Relations at Korea University. Research in comparative and historical political
+    economy, state capacity, and political methodology.
   favicon: images/favicon.svg
   open-graph: true
   search: false
@@ -19,32 +21,29 @@ website:
     pinned: true
     collapse: true
     left:
-      - href: index.qmd
-        text: About
-      - href: research.qmd
-        text: Research
-      - href: cv.qmd
-        text: CV
-      - href: contact.qmd
-        text: Contact
+    - href: index.qmd
+      text: About
+    - href: research.qmd
+      text: Research
+    - href: cv.qmd
+      text: CV
+    - href: contact.qmd
+      text: Contact
     right:
-      - icon: github
-        href: https://github.com/jongrock17
-        aria-label: GitHub
-        target: _blank
-      - icon: envelope
-        href: mailto:jongrock17@gmail.com
-        aria-label: Email
+    - icon: github
+      href: https://github.com/jongrock17
+      aria-label: GitHub
+      target: _blank
+    - icon: envelope
+      href: mailto:jongrock17@gmail.com
+      aria-label: Email
   page-footer:
     border: false
-    left: "© 2026 Jong Rock Jeong"
-    right: "Independent research · [Korea University](https://www.korea.ac.kr)"
-
+    left: © 2026 Jong Rock Jeong
+    right: Independent research · [Korea University](https://www.korea.ac.kr)
 format:
   html:
-    theme:
-      - cosmo
-      - custom.scss
+    theme: cosmo
     page-layout: full
     toc: false
     anchor-sections: false
@@ -53,3 +52,103 @@ format:
     smooth-scroll: true
     lang: en
     code-copy: true
+    css: site.css
+    embed-resources: true
+    include-in-header:
+      text: "<style>\n\n:root {\n  --jr-sans: -apple-system, BlinkMacSystemFont, \"\
+        Segoe UI\", Arial, sans-serif;\n  --jr-serif: Georgia, \"Times New Roman\"\
+        , serif;\n  --jr-ink: #263442;\n  --jr-muted: #566573;\n  --jr-accent: #245477;\n\
+        \  --jr-line: #dce2e7;\n}\nbody, #quarto-content { background: #fff; color:\
+        \ var(--jr-ink); font-family: var(--jr-sans); font-size: 16px; line-height:\
+        \ 1.65; letter-spacing: normal; word-spacing: normal; }\n#quarto-header {\
+        \ border-bottom: 1px solid var(--jr-line); }\n.navbar { background: #fff !important;\
+        \ min-height: 58px; box-shadow: none !important; }\n.navbar-container { max-width:\
+        \ 1040px; margin: auto; }\n.navbar-brand, .navbar-brand:hover { font-family:\
+        \ var(--jr-serif); font-size: 1.2rem; font-weight: 700; letter-spacing: normal;\
+        \ color: var(--jr-ink) !important; }\n.navbar .nav-link { font-family: var(--jr-sans);\
+        \ font-size: .95rem; letter-spacing: normal; color: var(--jr-muted) !important;\
+        \ }\n.navbar .nav-link.active, .navbar .nav-link:hover { color: var(--jr-accent)\
+        \ !important; }\n.navbar .nav-link.active { text-decoration: underline; text-underline-offset:\
+        \ 6px; }\nmain#quarto-document-content { margin: 0; padding: 0; min-width:\
+        \ 0; }\n.quarto-title-block { display: none; }\n.site-shell { width: calc(100%\
+        \ - 48px); max-width: 990px; margin: 0 auto; font-family: var(--jr-sans);\
+        \ font-size: 1rem; line-height: 1.65; letter-spacing: normal; word-spacing:\
+        \ normal; }\n.site-shell p, .site-shell li, .site-shell a, .site-shell strong,\
+        \ .site-shell span, .site-shell section, .site-shell div { letter-spacing:\
+        \ normal; word-spacing: normal; }\n.site-shell p { font-family: var(--jr-sans);\
+        \ font-size: 1rem; line-height: 1.65; margin: 0 0 1rem; }\n.site-shell h1,\
+        \ .site-shell h2, .site-shell h3 { font-family: var(--jr-serif); color: var(--jr-ink);\
+        \ letter-spacing: normal; word-spacing: normal; line-height: 1.35; }\n.site-shell\
+        \ a { color: var(--jr-accent); text-underline-offset: 3px; text-decoration-thickness:\
+        \ 1px; overflow-wrap: anywhere; }\n.site-shell a:hover { color: #123b59; }\n\
+        .academic-home { padding: 65px 0 48px; }\n.academic-layout { display: grid;\
+        \ grid-template-columns: 238px minmax(0, 1fr); gap: 55px; align-items: start;\
+        \ }\n.academic-portrait { margin: 5px 0 0; }\n.academic-photo-frame { width:\
+        \ 100%; aspect-ratio: 4 / 5; overflow: hidden; border: 1px solid var(--jr-line);\
+        \ background: #f2f4f5; }\n.academic-photo-frame img { width: 100%; height:\
+        \ 100%; object-fit: cover; object-position: center 23%; display: block; }\n\
+        .academic-portrait figcaption { margin-top: 9px; color: var(--jr-muted); text-align:\
+        \ center; font-size: .82rem; }\n.academic-copy h1 { font-size: clamp(2rem,\
+        \ 3.5vw, 2.6rem); font-weight: 400; margin: 0 0 7px; }\n.academic-copy p.academic-position\
+        \ { font-weight: 600; margin: 0; color: #344b5d; }\n.academic-copy p.academic-institution\
+        \ { font-size: .93rem; color: var(--jr-muted); margin: 0 0 24px; }\n.academic-interests\
+        \ { border-top: 1px solid var(--jr-line); padding-top: 14px; margin-top: 20px;\
+        \ }\n.academic-interests p { font-size: .9rem; color: var(--jr-muted); margin:\
+        \ 3px 0; }\n.academic-links { display: flex; flex-wrap: wrap; gap: 10px 18px;\
+        \ margin-top: 18px; font-size: .94rem; }\n.interior-shell { padding: 48px\
+        \ 0 65px; }\n.site-shell h1.interior-title { font-size: clamp(2rem, 4vw, 2.65rem);\
+        \ font-weight: 400; margin: 7px 0 15px; }\n.eyebrow { display: none; }\n.site-shell\
+        \ p.interior-lead { max-width: 800px; color: var(--jr-muted); margin-bottom:\
+        \ 28px; }\n.hairline-section { border-top: 1px solid var(--jr-line); padding:\
+        \ 25px 0 30px; }\n.section-index { color: var(--jr-accent); font-weight: 650;\
+        \ font-size: .86rem; margin-bottom: 16px; }\n.section-index span { margin:\
+        \ 0 .3rem; color: var(--jr-muted); }\n.research-item { padding: 14px 0 19px;\
+        \ border-bottom: 1px solid var(--jr-line); }\n.research-item:last-child {\
+        \ border-bottom: 0; }\n.item-index, .research-meta, .resource-type, .cv-dates\
+        \ { font-family: var(--jr-sans); font-size: .82rem; color: var(--jr-muted);\
+        \ line-height: 1.5; }\n.item-index, .resource-type { font-weight: 600; }\n\
+        .site-shell .research-item h3 { font-size: 1.25rem; font-weight: 600; margin:\
+        \ 7px 0 9px; }\n.research-item p { max-width: 850px; margin-bottom: 9px; }\n\
+        .site-shell h2.section-heading { font-size: 1.5rem; margin: 0 0 12px; }\n\
+        .resources-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr));\
+        \ gap: 14px; margin-top: 16px; }\n.resource-card { border: 1px solid var(--jr-line);\
+        \ padding: 18px; min-width: 0; }\n.site-shell .resource-card h3 { font-size:\
+        \ 1.15rem; margin: 7px 0; font-weight: 600; }\n.site-shell .resource-card\
+        \ p { font-size: .94rem; margin: 0; }\n.research-endnote { color: var(--jr-muted);\
+        \ font-size: .92rem; }\n.cv-action-row, .cv-action-row > p { display: flex;\
+        \ flex-wrap: wrap; gap: 12px; margin: 0 0 26px; }\n.cv-action-row > p { margin:\
+        \ 0; }\n.cv-action-row a { display: inline-flex; align-items: center; gap:\
+        \ 12px; padding: 9px 14px; font-family: var(--jr-sans); font-size: .93rem;\
+        \ font-weight: 600; text-decoration: none; border: 1px solid var(--jr-accent);\
+        \ border-radius: 3px; }\n.cv-action-row a.action-primary { background: var(--jr-accent);\
+        \ color: #fff; }\n.cv-action-row a.action-secondary:hover { background: #f0f4f7;\
+        \ }\n.cv-education-item { display: grid; grid-template-columns: 175px minmax(0,1fr);\
+        \ gap: 18px; padding: 15px 0; border-bottom: 1px solid var(--jr-line); }\n\
+        .cv-education-item p { margin: 0; }\n.cv-education-item strong { font-family:\
+        \ var(--jr-sans); font-weight: 650; }\n.cv-dates { padding-top: 3px; }\n.cv-preview\
+        \ summary { cursor: pointer; color: var(--jr-accent); font-weight: 600; padding:\
+        \ 10px 0; }\n.pdf-frame { border: 1px solid var(--jr-line); margin-top: 8px;\
+        \ }\n.pdf-frame iframe { width: 100%; height: 75vh; min-height: 420px; border:\
+        \ 0; display: block; }\n.mobile-pdf-note { color: var(--jr-muted); font-size:\
+        \ .9rem; margin-top: 10px; }\n.contact-page-grid { display: grid; grid-template-columns:\
+        \ minmax(0,1.2fr) minmax(0,1fr); gap: 45px; }\n.site-shell .contact-main h3\
+        \ { font-size: 1.3rem; margin: 0 0 12px; }\n.contact-email { font-family:\
+        \ var(--jr-sans); font-size: 1.05rem; }\n.contact-directory { display: flex;\
+        \ flex-direction: column; }\n.contact-directory > p { display: flex; flex-direction:\
+        \ column; margin: 0; }\n.contact-directory a { padding: 10px 0; border-bottom:\
+        \ 1px solid var(--jr-line); display: flex; justify-content: space-between;\
+        \ text-decoration: none; }\n.contact-signoff { border-top: 1px solid var(--jr-line);\
+        \ padding-top: 20px; font-size: .92rem; color: var(--jr-muted); }\n.signoff-mono\
+        \ { font-weight: 600; color: var(--jr-ink); }\n.nav-footer { max-width: 990px;\
+        \ margin: 0 auto; border-top: 1px solid var(--jr-line) !important; background:\
+        \ #fff; color: var(--jr-muted); font-size: .8rem; padding: 18px 0 !important;\
+        \ }\na:focus-visible, button:focus-visible, summary:focus-visible { outline:\
+        \ 2px solid var(--jr-accent); outline-offset: 4px; }\n@media (max-width: 760px)\
+        \ {\n  .site-shell { width: calc(100% - 36px); }\n  .academic-home, .interior-shell\
+        \ { padding-top: 32px; }\n  .academic-layout { grid-template-columns: 180px\
+        \ minmax(0,1fr); gap: 25px; }\n  .contact-page-grid { grid-template-columns:\
+        \ 1fr; gap: 20px; }\n  .nav-footer { margin: 0 18px; }\n}\n@media (max-width:\
+        \ 580px) {\n  .academic-layout, .resources-grid, .cv-education-item { grid-template-columns:\
+        \ 1fr; }\n  .academic-portrait { max-width: 175px; }\n  .academic-copy h1\
+        \ { font-size: 2rem; }\n  .cv-education-item { gap: 5px; }\n  .pdf-frame iframe\
+        \ { min-height: 300px; }\n}\n\nhtml, body {margin:0; padding:0;}\n\n</style>"
