@@ -7,9 +7,9 @@ description: "Working papers, projects, publications, and open-source data and m
 ::: {.site-shell .interior-shell}
 <div class="eyebrow"><span class="eyebrow-mark"></span> SCHOLARSHIP & PROJECTS</div>
 
-# Research<span class="accent-period">.</span> {.interior-title}
+<h1 class="interior-title">Research</h1>
 
-<p class="interior-lead">My work spans comparative and historical political economy and political methodology, with particular attention to institutions, state capacity, and the lasting effects of political conflict.</p>
+<p class="interior-lead">My research spans comparative and historical political economy and political methodology, with a focus on how political institutions and economic transformations shape the distribution of resources and political power.</p>
 
 ::: {.hairline-section}
 <div class="section-index">01 <span>/</span> WORKING PAPERS</div>
@@ -75,9 +75,9 @@ Woo Chang Kang, Sumin Kim, and Jong Rock Jeong, editors. *Bunny on the Moon*, 20
 
 ::: {.hairline-section .open-research}
 <div class="section-index">04 <span>/</span> OPEN RESEARCH</div>
-## Data, software & models {.section-heading}
+<h2 class="section-heading">Data, software &amp; models</h2>
 
-The following research tools and data are publicly listed in my CV.
+Selected publicly available datasets, models, and research tools.
 
 ::: {.resources-grid}
 ::: {.resource-card}

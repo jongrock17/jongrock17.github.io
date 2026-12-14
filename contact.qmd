@@ -7,17 +7,15 @@ description: "Contact and scholarly profiles for Jong Rock Jeong."
 ::: {.site-shell .interior-shell}
 <div class="eyebrow"><span class="eyebrow-mark"></span> GET IN TOUCH</div>
 
-# Contact<span class="accent-period">.</span> {.interior-title}
+<h1 class="interior-title">Contact</h1>
 
-<p class="interior-lead">I welcome questions about my research and opportunities to exchange ideas across political economy, historical analysis, and computational social science.</p>
+<p class="interior-lead">For academic inquiries and research collaborations, please contact me by email.</p>
 
 ::: {.hairline-section .contact-page-grid}
 ::: {.contact-main}
 <div class="section-index">01 <span>/</span> EMAIL</div>
 
-### Let's start a conversation.
-
-For academic inquiries, research-related questions, or possible collaborations, please get in touch.
+### Email
 
 <a class="contact-email" href="mailto:jongrock17@gmail.com">jongrock17@gmail.com <span aria-hidden="true">↗</span></a>
 :::

@@ -9,7 +9,7 @@ resources:
 ::: {.site-shell .interior-shell}
 <div class="eyebrow"><span class="eyebrow-mark"></span> ACADEMIC BACKGROUND</div>
 
-# Curriculum <em>Vitae.</em> {.interior-title}
+<h1 class="interior-title">Curriculum Vitae</h1>
 
 <p class="interior-lead">Education, working papers, publications, research and teaching experience, grants, and selected academic activities.</p>
 
@@ -55,9 +55,11 @@ Korea University
 ::: {.hairline-section .cv-document}
 <div class="section-index">02 <span>/</span> FULL CV</div>
 
+<details class="cv-preview"><summary>Preview full CV</summary>
 <div class="pdf-frame">
 <iframe title="Jong Rock Jeong curriculum vitae PDF" src="cv.pdf#view=FitH" loading="lazy">Your browser does not support embedded PDFs. <a href="cv.pdf">Download the CV</a>.</iframe>
 </div>
+</details>
 
 <div class="mobile-pdf-note">On mobile, the PDF may open in a separate reader. <a href="cv.pdf">Open the full CV ↗</a></div>
 :::

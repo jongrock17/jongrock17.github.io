@@ -17,13 +17,13 @@ description: "Jong Rock Jeong is an M.A. student at Korea University working in 
 <p class="academic-position">M.A. Student in Political Science and International Relations</p>
 <p class="academic-institution">Korea University · Seoul, South Korea</p>
 
-<p>I am an M.A. student in Political Science and International Relations at Korea University, where I am advised by Professor Hyeok Yong Kwon. I hold a B.A. in Political Science and International Relations and a B.Ec. in Statistics from Korea University.</p>
+<p>I am an M.A. student in Political Science and International Relations at Korea University. I hold a B.A. in Political Science and International Relations and a B.Ec. in Statistics from Korea University.</p>
 
-<p>My research focuses on <strong>comparative and historical political economy</strong>. I study how states build institutions, mobilize resources, and respond to local political demands, as well as how historical political conflict shapes contemporary political behavior.</p>
+<p>My research interests lie in <strong>comparative and historical political economy</strong>. I study how political institutions and economic transformations shape the distribution of resources and political power across social groups. My research spans state formation and capacity, the historical legacies of political institutions and conflicts, and the politics of labor, redistribution, and inequality.</p>
 
-<p>My work combines historical data with quantitative methods, including causal inference, Bayesian statistics, and computational text analysis.</p>
+<p>Methodologically, I combine original data collection with quantitative approaches, including causal inference, Bayesian statistics, and computational text analysis. I am particularly interested in connecting historical and contemporary perspectives on political economy across East Asia and Western democracies.</p>
 
-<p class="academic-interests"><strong>Research interests</strong><br />Political Economy · Historical Political Economy · State Capacity · Political Methodology</p>
+<div class="academic-interests"><strong>Research interests</strong><p>Comparative Political Economy · Historical Political Economy · Political Methodology</p><p>State Formation · State Capacity · Political Institutions · Labor · Redistribution · Inequality</p></div>
 
 <nav class="academic-links" aria-label="Academic links">
 <a href="research.html">Research</a>
