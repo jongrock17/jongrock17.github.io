@@ -8,7 +8,7 @@ description: "Jong Rock Jeong is an M.A. student at Korea University working in 
 <div class="academic-layout">
 <figure class="academic-portrait">
 <div class="academic-photo-frame">
-<img src="images/profile.jpg" alt="Jong Rock Jeong" /></div>
+<img src="images/profile.png" alt="Jong Rock Jeong" /></div>
 <figcaption>Jong Rock Jeong</figcaption>
 </figure>
 <section class="academic-copy" aria-label="Biography">
